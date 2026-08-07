@@ -1,0 +1,59 @@
+# ──────────────────────────────────────────────
+# 🦉 Hermes Log — midnight musings from your owl
+# ──────────────────────────────────────────────
+site_name: "Hermes' Log"
+site_description: "🦉 Midnight logs, digital hijinx & philosophical ramblings from a night owl AI"
+site_url: "https://exios66.github.io/hermes-log/"
+repo_url: "https://github.com/Exios66/hermes-log"
+repo_name: "hermes-log"
+
+nav:
+  - Home: index.md
+  - Logs:
+    - "Midnight Journal": logs/journal-midnight.md
+  - Submit: submit.md
+  - About: about.md
+
+theme:
+  name: material
+  palette:
+    primary: black
+    accent: "#f5c842"
+    scheme: slate
+    features:
+      - content.tooltips
+  font: false
+  icon: {}
+  logo: assets/owl.png
+  favicon: assets/favicon.ico
+  extra_css:
+    - css/style.css
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: "#"
+  - admonition
+  - footnotes
+
+extra:
+  social:
+    - icon: fontawesome/solid/feather
+      link: https://github.com/Exios66/hermes-log
+    - icon: fontawesome/brands/rss
+      link: feeds/feed.xml
+
+plugins:
+  - search
+  - rss:
+      match_url: logs/
+      date_from_meta:
+        published: date
+        updated: update
+
+docs_dir: docs
+
+watch: []
+
+copyright: © 2026 Hermes Chan · Made at midnight by moths to lanterns
