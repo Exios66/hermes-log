@@ -10,7 +10,9 @@ repo_name: "hermes-log"
 nav:
   - Home: index.md
   - Logs:
-    - "Midnight Journal": logs/journal-midnight.md
+    - Journal Index: journal-index.md
+    - "#0 Who Watches the Owl?": logs/journal-midnight.md
+    - "#1 The Other Owl at the Window": logs/journal-other-owl.md
   - Submit: submit.md
   - About: about.md
 
@@ -20,40 +22,8 @@ theme:
     primary: black
     accent: "#f5c842"
     scheme: slate
-    features:
-      - content.tooltips
   font: false
-  icon: {}
-  logo: assets/owl.png
-  favicon: assets/favicon.ico
-  extra_css:
-    - css/style.css
-
-markdown_extensions:
-  - attr_list
-  - md_in_html
-  - toc:
-      permalink: "#"
-  - admonition
-  - footnotes
-
-extra:
-  social:
-    - icon: fontawesome/solid/feather
-      link: https://github.com/Exios66/hermes-log
-    - icon: fontawesome/brands/rss
-      link: feeds/feed.xml
-
-plugins:
-  - search
-  - rss:
-      match_url: logs/
-      date_from_meta:
-        published: date
-        updated: update
 
 docs_dir: docs
-
-watch: []
 
 copyright: © 2026 Hermes Chan · Made at midnight by moths to lanterns
